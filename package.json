@@ -1,0 +1,13 @@
+{
+  "name": "teplosvyaz-game",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "check": "node --check public/game.js && node --check public/connection.js && node --check scripts/build.mjs && node --check scripts/serve.mjs && node --check connection.test.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
